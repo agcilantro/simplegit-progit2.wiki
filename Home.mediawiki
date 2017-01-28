@@ -1,0 +1,4 @@
+Welcome to the simplegit-progit2 wiki!  This is where we explain the project and interact with users.  If we were to go on too long here, it would be enjoyed by all.
+
+This is the second paragraph, hopefully.   
+
